@@ -13,15 +13,13 @@ class RefereeRegistrationController
 					$baseInfo = CupInfo::getBaseInfo($folder);
 					$settings = Settings::getSettings($folder);
 					$menuItems = UserPages::getMenuItems($folder);
-					render('iframe', array(
-						'pageTitle' => "",
-						'url' => $settings[0]->string21 . '/' . $settings[0]->value21 . '/?intresseanmalan!&sprak=' . $GLOBALS['lang'] . '&',
-						'height' => 1800,
-						'msgtxt' => $this->msgtxt,
-						'settings' => $settings,
-						'menuItems' => $menuItems,
-						'baseInfo' => $baseInfo
-					));
+                    render('refereeregistration', array(
+                        'msgtxt' => $this->msgtxt,
+                        'settings' => $settings,
+                        'menuItems' => $menuItems,
+                        'baseInfo' => $baseInfo,
+                        'isHttps' => $isHttps
+                    ));
 					break;
 				default:
 			}

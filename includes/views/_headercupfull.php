@@ -39,7 +39,7 @@
               <li><a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100" href="?home=<?php echo $_GET['home']; ?>&layout=1&arenas"><?php echo S_SPELPLATSER ?></a></li>
               <?php echo $settings[0]->value8 == "1" ? "" : "-->"; ?>
               <?php echo $settings[0]->value12 == "1" ? "" : "<!--"; ?>
-              <li><a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100" href="?home=<?php echo $_GET['home']; ?>&layout=1&referees"><?php echo S_DOMARE ?></a></li>
+              <li><a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100" href="<?php echo $settings[0]->bool11 == 'true' ? 'https://www.domarappen.se/?teamplay_cup=' . $_GET['home'] : '?home=' . $_GET['home'] . '&layout=1&referees' ?>"><?php echo S_DOMARE ?></a></li>
               <?php echo $settings[0]->value12 == "1" ? "" : "-->"; ?>
               <?php if (is_array($menuItems)) { foreach ($menuItems as $menuItem) { if ($menuItem['type'][0] == "1") { echo '<li><a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100" href="?home=' . $_GET['home'] . '&layout=1&userpage&scope=' . $menuItem['id'][0] . '">' . $menuItem['menutitle'][0] . '</a></li>'; } } } ?>
             </ul>
@@ -89,10 +89,6 @@
           <a class="rounded-full px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100" href="?home=<?php echo $_GET['home']; ?>&layout=1&refereeregistration"><?php echo S_INTRESSEANMALANDOMARE ?></a>
           <?php echo ($settings[0]->bool7 == 'true' and !isHttps()) ? "" : "-->"; ?>
 
-          <?php echo ($settings[0]->bool7 == 'true' and isHttps()) ? "" : "<!--"; ?>
-          <a class="rounded-full px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100" href="<?php echo $settings[0]->string21 . '/' . $settings[0]->value21 . '/?intresseanmalan!=' . $GLOBALS['lang']  . '&' ?>" target="_blank"><?php echo S_INTRESSEANMALANDOMARE ?></a>
-          <?php echo ($settings[0]->bool7 == 'true' and isHttps()) ? "" : "-->"; ?>
-
           <?php echo $settings[0]->value27 == "1" ? "" : "<!--"; ?>
           <a class="tp-btn rounded-full bg-slate-900 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-slate-700" href="?home=<?php echo $_GET['home']; ?>&layout=1&registration"><?php echo S_ANMALAN ?></a>
           <?php echo $settings[0]->value27 == "1" ? "" : "-->"; ?>
@@ -110,7 +106,7 @@
               <li><a href="?home=<?php echo $_GET['home']; ?>&layout=1&news"><?php echo S_NYHETER ?></a></li>
               <li><a href="?home=<?php echo $_GET['home']; ?>&layout=1&rules"><?php echo S_REGLER ?></a></li>
               <?php echo $settings[0]->value8 == "1" ? "" : "<!--"; ?><li><a href="?home=<?php echo $_GET['home']; ?>&layout=1&arenas"><?php echo S_SPELPLATSER ?></a></li><?php echo $settings[0]->value8 == "1" ? "" : "-->"; ?>
-              <?php echo $settings[0]->value12 == "1" ? "" : "<!--"; ?><li><a href="?home=<?php echo $_GET['home']; ?>&layout=1&referees"><?php echo S_DOMARE ?></a></li><?php echo $settings[0]->value12 == "1" ? "" : "-->"; ?>
+              <?php echo $settings[0]->value12 == "1" ? "" : "<!--"; ?><li><a href="<?php echo $settings[0]->bool11 == 'true' ? 'https://www.domarappen.se/?teamplay_cup=' . $_GET['home'] : '?home=' . $_GET['home'] . '&layout=1&referees' ?>"><?php echo S_DOMARE ?></a></li><?php echo $settings[0]->value12 == "1" ? "" : "-->"; ?>
             </ul>
           </div>
           <a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100" href="?home=<?php echo $_GET['home']; ?>&layout=1&teams&scope=all"><?php echo S_LAG_PLURAL ?></a>

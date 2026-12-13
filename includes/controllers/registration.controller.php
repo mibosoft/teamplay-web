@@ -15,25 +15,15 @@ class RegistrationController
                     $settings = Settings::getSettings($folder);
                     $menuItems = UserPages::getMenuItems($folder);
                     $isHttps = isHttps();
-                    if (isset($_GET['form'])) {
-                        render('iframe', array(
-                            'pageTitle' => "",
-                            'url' => $settings[0]->string21 . '/' . $settings[0]->value21 . '/?anmalan!=' . $GLOBALS['lang'] . '&',
-                            'height' => 1800,
-                            'msgtxt' => $this->msgtxt,
-                            'settings' => $settings,
-                            'menuItems' => $menuItems,
-                            'baseInfo' => $baseInfo
-                        ));
-                    } else {
-                        render('registration', array(
-                            'msgtxt' => $this->msgtxt,
-                            'settings' => $settings,
-                            'menuItems' => $menuItems,
-                            'baseInfo' => $baseInfo,
-                            'isHttps' => $isHttps
-                        ));
-                    }
+
+                    render('registration', array(
+                        'msgtxt' => $this->msgtxt,
+                        'settings' => $settings,
+                        'menuItems' => $menuItems,
+                        'baseInfo' => $baseInfo,
+                        'isHttps' => $isHttps
+                    ));
+                    
                     break;
                 default:
             }
