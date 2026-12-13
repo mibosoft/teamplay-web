@@ -13,6 +13,8 @@ class RefereeRegistrationController
 					$baseInfo = CupInfo::getBaseInfo($folder);
 					$settings = Settings::getSettings($folder);
 					$menuItems = UserPages::getMenuItems($folder);
+                    $isHttps = isHttps();  // No longer used
+
                     render('refereeregistration', array(
                         'msgtxt' => $this->msgtxt,
                         'settings' => $settings,
