@@ -14,7 +14,7 @@ class RegistrationController
                     $baseInfo = CupInfo::getBaseInfo($folder);
                     $settings = Settings::getSettings($folder);
                     $menuItems = UserPages::getMenuItems($folder);
-                    $isHttps = isHttps();
+                    $isHttps = isHttps();  // No longer used
 
                     render('registration', array(
                         'msgtxt' => $this->msgtxt,

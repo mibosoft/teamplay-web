@@ -85,9 +85,9 @@
 
           <?php if (is_array($menuItems)) { foreach ($menuItems as $menuItem) { if ($menuItem['type'][0] == "2") { echo '<a class="rounded-full px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100" href="?home=' . $_GET['home'] . '&layout=1&userpage&scope=' . $menuItem['id'][0] . '">' . $menuItem['menutitle'][0] . '</a>'; } } } ?>
 
-          <?php echo ($settings[0]->bool7 == 'true' and !isHttps()) ? "" : "<!--"; ?>
+          <?php echo ($settings[0]->bool7 == 'true') ? "" : "<!--"; ?>
           <a class="rounded-full px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100" href="?home=<?php echo $_GET['home']; ?>&layout=1&refereeregistration"><?php echo S_INTRESSEANMALANDOMARE ?></a>
-          <?php echo ($settings[0]->bool7 == 'true' and !isHttps()) ? "" : "-->"; ?>
+          <?php echo ($settings[0]->bool7 == 'true') ? "" : "-->"; ?>
 
           <?php echo $settings[0]->value27 == "1" ? "" : "<!--"; ?>
           <a class="tp-btn rounded-full bg-slate-900 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-slate-700" href="?home=<?php echo $_GET['home']; ?>&layout=1&registration"><?php echo S_ANMALAN ?></a>
@@ -143,9 +143,9 @@
           </div>
           <?php echo $settings[0]->bool8 == 'true' ? "" : "-->"; ?>
           <?php if (is_array($menuItems)) { foreach ($menuItems as $menuItem) { if ($menuItem['type'][0] == "2") { echo '<a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100" href="?home=' . $_GET['home'] . '&layout=1&userpage&scope=' . $menuItem['id'][0] . '">' . $menuItem['menutitle'][0] . '</a>'; } } } ?>
-          <?php echo ($settings[0]->bool7 == 'true' and !isHttps()) ? "" : "<!--"; ?>
+          <?php echo ($settings[0]->bool7 == 'true') ? "" : "<!--"; ?>
           <a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100" href="?home=<?php echo $_GET['home']; ?>&layout=1&refereeregistration"><?php echo S_INTRESSEANMALANDOMARE ?></a>
-          <?php echo ($settings[0]->bool7 == 'true' and !isHttps()) ? "" : "-->"; ?>
+          <?php echo ($settings[0]->bool7 == 'true') ? "" : "-->"; ?>
           <?php echo $settings[0]->value27 == "1" ? "" : "<!--"; ?>
           <a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100" href="?home=<?php echo $_GET['home']; ?>&layout=1&registration"><?php echo S_ANMALAN ?></a>
           <?php echo $settings[0]->value27 == "1" ? "" : "-->"; ?>
