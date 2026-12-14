@@ -7,7 +7,7 @@
         <br>
         <p><?php echo S_SISTAANMALNINGSDAG ?> : <strong><?php echo $baseInfo->bas->sista_anmd ?></strong></p>
         <br>
-        <p><a class="btn btn-info" href="<?php echo $settings[0]->bool11 == 'true' ? 'https://www.domarappen.se/?teamplay_ref=' . $_GET['home'] : $settings[0]->string21 . '/' . $settings[0]->value21 . '/?intresseanmalan!&sprak=' . $GLOBALS['lang']  . '&' ?> role="button" target="_blank"><?php echo S_ANMALNINGSFORMULAR ?></a></p>
+        <p><a class="btn btn-info" href="<?php echo $settings[0]->bool11 == 'true' ? 'https://www.domarappen.se/?teamplay_ref=' . $_GET['home'] : $settings[0]->string21 . '/' . $settings[0]->value21 . '/?intresseanmalan!&sprak=' . $GLOBALS['lang']  . '&' ?>" role="button" target="_blank"><?php echo S_ANMALNINGSFORMULAR ?></a></p>
     </div><!-- /.content -->
 </div>
 
